@@ -6,7 +6,6 @@ __v0_jsx-dev-runtime.ts
 # Common ignores
 node_modules/
 .next/
-.env
-.env.*
 !.env.example
 .DS_Store
+config.bat
